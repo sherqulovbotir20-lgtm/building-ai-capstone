@@ -2,7 +2,7 @@
 
 Course project for **Building AI** (University of Helsinki and MinnaLearn) by Botirjon Sherqulov ([@sherqulovbotir20-lgtm](https://github.com/sherqulovbotir20-lgtm)).
 
-## Overview and problem statement
+## Summary
 
 How can basic machine learning methods estimate a value (a cabin's price), classify points, and measure how similar two records or texts are? This project answers with small, readable Python modules, one per technique.
 
